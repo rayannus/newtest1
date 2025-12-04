@@ -1,0 +1,10 @@
+# .gitignore
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.s3cfg
+*.pem
+*.key
+*.log
+*.lock
